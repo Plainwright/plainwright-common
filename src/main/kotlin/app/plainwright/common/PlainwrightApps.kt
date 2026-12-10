@@ -1,0 +1,29 @@
+package app.plainwright.common
+
+import androidx.compose.ui.graphics.Color
+
+/** One app in the Plainwright family. */
+data class PlainwrightApp(
+    val name: String,
+    val what: String,
+    val packageId: String,
+    val repo: String,
+    val color: Color,
+    val wave: Int,
+)
+
+/** All 12 apps, in the order the website and guide use. */
+val PLAINWRIGHT_APPS: List<PlainwrightApp> = listOf(
+    PlainwrightApp("ScanWright", "Document scanner", "app.plainwright.scan", "scanwright", Color(0xFF0D9488), 1),
+    PlainwrightApp("PageWright", "PDF reader and editor", "app.plainwright.page", "pagewright", Color(0xFFDC2626), 1),
+    PlainwrightApp("NoteWright", "Notes and checklists", "app.plainwright.note", "notewright", Color(0xFF65A30D), 1),
+    PlainwrightApp("TaskWright", "To-do list and planner", "app.plainwright.task", "taskwright", Color(0xFF4F46E5), 1),
+    PlainwrightApp("PhotoWright", "Photo editor", "app.plainwright.photo", "photowright", Color(0xFF0284C7), 2),
+    PlainwrightApp("LightWright", "Photo colour and light", "app.plainwright.light", "lightwright", Color(0xFF92603A), 2),
+    PlainwrightApp("DesignWright", "Posters and social graphics", "app.plainwright.design", "designwright", Color(0xFF7C3AED), 2),
+    PlainwrightApp("FocusWright", "Focus timer", "app.plainwright.focus", "focuswright", Color(0xFFEA580C), 2),
+    PlainwrightApp("DocWright", "Word processor", "app.plainwright.doc", "docwright", Color(0xFF2563EB), 3),
+    PlainwrightApp("GridWright", "Spreadsheets", "app.plainwright.grid", "gridwright", Color(0xFF15803D), 3),
+    PlainwrightApp("DeckWright", "Slides and presentations", "app.plainwright.deck", "deckwright", Color(0xFFDB2777), 3),
+    PlainwrightApp("FilmWright", "Video editor", "app.plainwright.film", "filmwright", Color(0xFFC026D3), 3),
+)

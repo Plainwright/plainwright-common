@@ -1,0 +1,13 @@
+# Changelog
+
+Everything added, changed or removed in plainwright-common, newest first.
+Versions follow major.minor.patch. 1.0.0 arrives with Plainwright 1.0.
+
+## [0.0.1] - 2026-12-10
+
+### Added
+- Android library setup (Kotlin, Jetpack Compose, Android 9 and newer), built from inside each app as a git submodule.
+- `PlainwrightTheme`: the family colours in light and dark mode, with each app's own colour as the accent.
+- `PLAINWRIGHT_APPS`: the 12 apps with their names, jobs, package IDs, repos, colours and waves.
+- About Plainwright screen: app version, the no-ads promise, the licence, links to the source code and website, and the other apps.
+- Unit tests for the app list.
