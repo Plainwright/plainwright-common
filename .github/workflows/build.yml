@@ -1,0 +1,33 @@
+name: Build
+
+# plainwright-common uses the version catalog of the app that includes it, so it can't be built on its own.
+# This builds, tests and lints it inside each app, with the app's common/ folder replaced by this commit.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [scanwright, pagewright, notewright, taskwright]
+    steps:
+      - name: Check out ${{ matrix.app }}
+        uses: actions/checkout@v4
+        with:
+          repository: Plainwright/${{ matrix.app }}
+      - name: Check out this commit into its common/ folder
+        uses: actions/checkout@v4
+        with:
+          path: common
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build, test and lint inside ${{ matrix.app }}
+        run: ./gradlew :common:testDebugUnitTest :common:lintDebug assembleDebug --stacktrace
