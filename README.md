@@ -2,7 +2,7 @@
 
 Shared code for the [Plainwright](https://plainwright.app) Android apps: the parts every app uses, so they look and work the same.
 
-> **Status: in development, version 0.0.1.** Used by NoteWright; not stable yet.
+> **Status: in development, version 0.0.1.** Used by ScanWright, PageWright, NoteWright and TaskWright; not stable yet.
 
 ## Planned contents
 
@@ -35,6 +35,9 @@ git commit -m "chore: update plainwright-common"
 
 Version 0.0.1 contains the shared theme, the list of the 12 apps, and the About Plainwright screen.
 See [CHANGELOG.md](CHANGELOG.md) for what changes in each version.
+
+Every push and pull request is built, tested and linted on GitHub Actions inside each app that uses it, so a change
+that would break one of them shows up before it reaches `main`.
 
 ## Licence
 
