@@ -8,5 +8,12 @@
     <string name="pw_licence">Free software under the GNU General Public License, version 3 or later.</string>
     <string name="pw_source_code">Source code</string>
     <string name="pw_website">plainwright.app</string>
+    <string name="pw_check_version">Check for a new version</string>
+    <string name="pw_check_version_how">Opens the website in your browser. This app never goes online by itself.</string>
+    <string name="pw_download">Download</string>
+    <!-- Read out by TalkBack in place of "Download". %1$s is an app, such as PageWright. -->
+    <string name="pw_download_app">Download %1$s</string>
+    <string name="pw_this_app">This app</string>
+    <string name="pw_planned">Planned</string>
     <string name="pw_family">The Plainwright apps</string>
 </resources>

@@ -9,6 +9,18 @@ class PlainwrightAppsTest {
         assertEquals(listOf(4, 4, 4), (1..3).map { w -> PLAINWRIGHT_APPS.count { it.wave == w } })
     }
 
+    @Test fun onlyReleasedAppsHaveADownload() {
+        assertEquals(
+            listOf("ScanWright", "PageWright", "NoteWright", "TaskWright"),
+            PLAINWRIGHT_APPS.filter { it.released }.map { it.name },
+        )
+    }
+
+    @Test fun everyAppHasItsOwnPage() {
+        assertEquals("https://plainwright.app/notewright", PLAINWRIGHT_APPS.first { it.name == "NoteWright" }.page)
+        assertEquals(PLAINWRIGHT_APPS.size, PLAINWRIGHT_APPS.map { it.page }.toSet().size)
+    }
+
     @Test fun packageIdsAreUnique() {
         assertEquals(PLAINWRIGHT_APPS.size, PLAINWRIGHT_APPS.map { it.packageId }.toSet().size)
     }

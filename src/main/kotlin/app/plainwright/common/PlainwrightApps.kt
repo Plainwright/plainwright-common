@@ -10,14 +10,21 @@ data class PlainwrightApp(
     val repo: String,
     val color: Color,
     val wave: Int,
-)
+    /** True once it can be downloaded. The others are still planned. */
+    val released: Boolean = false,
+) {
+    /** Its page on the website, with the newest version and the download. */
+    val page: String get() = "$PLAINWRIGHT_SITE/$repo"
+}
+
+const val PLAINWRIGHT_SITE = "https://plainwright.app"
 
 /** All 12 apps, in the order the website and guide use. */
 val PLAINWRIGHT_APPS: List<PlainwrightApp> = listOf(
-    PlainwrightApp("ScanWright", "Document scanner", "app.plainwright.scan", "scanwright", Color(0xFF0D9488), 1),
-    PlainwrightApp("PageWright", "PDF reader and editor", "app.plainwright.page", "pagewright", Color(0xFFDC2626), 1),
-    PlainwrightApp("NoteWright", "Notes and checklists", "app.plainwright.note", "notewright", Color(0xFF65A30D), 1),
-    PlainwrightApp("TaskWright", "To-do list and planner", "app.plainwright.task", "taskwright", Color(0xFF4F46E5), 1),
+    PlainwrightApp("ScanWright", "Document scanner", "app.plainwright.scan", "scanwright", Color(0xFF0D9488), 1, released = true),
+    PlainwrightApp("PageWright", "PDF reader and editor", "app.plainwright.page", "pagewright", Color(0xFFDC2626), 1, released = true),
+    PlainwrightApp("NoteWright", "Notes and checklists", "app.plainwright.note", "notewright", Color(0xFF65A30D), 1, released = true),
+    PlainwrightApp("TaskWright", "To-do list and planner", "app.plainwright.task", "taskwright", Color(0xFF4F46E5), 1, released = true),
     PlainwrightApp("PhotoWright", "Photo editor", "app.plainwright.photo", "photowright", Color(0xFF0284C7), 2),
     PlainwrightApp("LightWright", "Photo colour and light", "app.plainwright.light", "lightwright", Color(0xFF92603A), 2),
     PlainwrightApp("DesignWright", "Posters and social graphics", "app.plainwright.design", "designwright", Color(0xFF7C3AED), 2),
