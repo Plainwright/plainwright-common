@@ -3,6 +3,13 @@
 Everything added, changed or removed in plainwright-common, newest first.
 Versions follow major.minor.patch. 1.0.0 arrives with Plainwright 1.0.
 
+## [0.0.2] - 2026-12-26
+
+### Added
+- About Plainwright: a button that opens the app's page on the website to check for a new version, and a Download button next to
+  each app that is out. Apps still to come say Planned. Links open in the browser; the apps stay offline.
+- `PlainwrightApp.released` and `PlainwrightApp.page`, with tests.
+
 ## [0.0.1] - 2026-12-10
 
 ### Added
