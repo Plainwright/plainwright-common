@@ -3,6 +3,14 @@
 Everything added, changed or removed in plainwright-common, newest first.
 Versions follow major.minor.patch. 1.0.0 arrives with Plainwright 1.0.
 
+## [0.0.3] - 2026-12-28
+
+### Added
+- FocusWright, PhotoWright, LightWright and DesignWright are out: About Plainwright shows a Download button for them.
+
+### Fixed
+- Selected chips, sheets, menus, switches and messages are in the app's own colours instead of Material's lilac.
+
 ## [0.0.2] - 2026-12-26
 
 ### Added

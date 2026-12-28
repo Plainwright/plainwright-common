@@ -11,7 +11,7 @@ class PlainwrightAppsTest {
 
     @Test fun onlyReleasedAppsHaveADownload() {
         assertEquals(
-            listOf("ScanWright", "PageWright", "NoteWright", "TaskWright"),
+            listOf("ScanWright", "PageWright", "NoteWright", "TaskWright", "PhotoWright", "LightWright", "DesignWright", "FocusWright"),
             PLAINWRIGHT_APPS.filter { it.released }.map { it.name },
         )
     }
