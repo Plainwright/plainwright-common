@@ -6,6 +6,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
 
 /** The family colours, the same as on plainwright.app. */
 object PlainwrightColors {
@@ -38,6 +39,21 @@ fun PlainwrightTheme(
             surface = PlainwrightColors.Night,
             onSurface = PlainwrightColors.Paper,
             surfaceContainer = PlainwrightColors.NightCard,
+            // Without these, Material fills in its own lilac.
+            secondaryContainer = lerp(PlainwrightColors.Night, accent, 0.38f),
+            onSecondaryContainer = PlainwrightColors.Paper,
+            surfaceVariant = Color(0xFF3A362F),
+            onSurfaceVariant = Color(0xFFC9C2B4),
+            surfaceContainerLowest = Color(0xFF14120F),
+            surfaceContainerLow = Color(0xFF211E19),
+            surfaceContainerHigh = Color(0xFF2E2B25),
+            surfaceContainerHighest = Color(0xFF38342D),
+            surfaceTint = accent,
+            outline = Color(0xFF8E8778),
+            outlineVariant = Color(0xFF4A453C),
+            inverseSurface = PlainwrightColors.Paper,
+            inverseOnSurface = PlainwrightColors.Ink,
+            inversePrimary = lerp(accent, PlainwrightColors.Ink, 0.45f),
         )
     } else {
         lightColorScheme(
@@ -49,6 +65,20 @@ fun PlainwrightTheme(
             surface = PlainwrightColors.Paper,
             onSurface = PlainwrightColors.Ink,
             surfaceContainer = PlainwrightColors.Card,
+            secondaryContainer = lerp(PlainwrightColors.Paper, accent, 0.22f),
+            onSecondaryContainer = PlainwrightColors.Ink,
+            surfaceVariant = Color(0xFFE2DCCF),
+            onSurfaceVariant = Color(0xFF5B554A),
+            surfaceContainerLowest = Color.White,
+            surfaceContainerLow = Color(0xFFF7F4EC),
+            surfaceContainerHigh = Color(0xFFFBF9F4),
+            surfaceContainerHighest = Color(0xFFE8E2D6),
+            surfaceTint = accent,
+            outline = Color(0xFF857E70),
+            outlineVariant = Color(0xFFD0C9BA),
+            inverseSurface = PlainwrightColors.Night,
+            inverseOnSurface = PlainwrightColors.Paper,
+            inversePrimary = lerp(accent, PlainwrightColors.Paper, 0.45f),
         )
     }
     MaterialTheme(colorScheme = colors, content = content)
