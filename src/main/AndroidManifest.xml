@@ -1,2 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest />
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lets About see which of the other Plainwright apps are on the phone, to offer Open instead of Get. Only these twelve, and no permission. -->
+    <queries>
+        <package android:name="app.plainwright.scan" />
+        <package android:name="app.plainwright.page" />
+        <package android:name="app.plainwright.note" />
+        <package android:name="app.plainwright.task" />
+        <package android:name="app.plainwright.photo" />
+        <package android:name="app.plainwright.light" />
+        <package android:name="app.plainwright.design" />
+        <package android:name="app.plainwright.focus" />
+        <package android:name="app.plainwright.doc" />
+        <package android:name="app.plainwright.grid" />
+        <package android:name="app.plainwright.deck" />
+        <package android:name="app.plainwright.film" />
+    </queries>
+</manifest>

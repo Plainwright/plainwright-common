@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The glyph of an app, as on its icon and on plainwright.app, without the coloured square. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:pathData="M34 20 L62 20 C62.8 20 63.56 20.15 64.3 20.46 C65.03 20.76 65.68 21.2 66.24 21.76 C66.81 22.32 67.24 22.97 67.54 23.7 C67.85 24.44 68 25.2 68 26 L68 70 C68 70.8 67.85 71.56 67.54 72.3 C67.24 73.03 66.81 73.68 66.24 74.24 C65.68 74.81 65.03 75.24 64.3 75.54 C63.56 75.85 62.8 76 62 76 L34 76 C33.2 76 32.44 75.85 31.7 75.54 C30.97 75.24 30.32 74.81 29.76 74.24 C29.2 73.68 28.76 73.03 28.46 72.3 C28.15 71.56 28 70.8 28 70 L28 26 C28 25.2 28.15 24.44 28.46 23.7 C28.76 22.97 29.2 22.32 29.76 21.76 C30.32 21.2 30.97 20.76 31.7 20.46 C32.44 20.15 33.2 20 34 20 Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M37 34 L59 34 M37 44 L59 44 M37 54 L49 54 M56 50 L56 62" android:strokeColor="#FFFFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>
