@@ -3,7 +3,7 @@
 Everything added, changed or removed in plainwright-common, newest first.
 Versions follow major.minor.patch. 1.0.0 arrives with Plainwright 1.0.
 
-## [0.0.4] - Unreleased
+## [0.0.4] - 2027-01-02
 
 ### Changed
 - **A new About screen.** Every app shows with its real icon, and the ones on your phone have an Open button. This app's icon, version and
