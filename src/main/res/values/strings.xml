@@ -1,19 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Strings shared by every Plainwright app. Prefixed pw_ so they never clash with an app's own. -->
-    <string name="pw_about_title">About Plainwright</string>
+    <string name="pw_about_title">About</string>
     <string name="pw_back">Back</string>
     <string name="pw_version">Version %1$s</string>
-    <string name="pw_promise">Part of Plainwright: everyday apps with no ads, no paywalls and no account. Your files stay on your phone.</string>
-    <string name="pw_licence">Free software under the GNU General Public License, version 3 or later.</string>
-    <string name="pw_source_code">Source code</string>
-    <string name="pw_website">plainwright.app</string>
     <string name="pw_check_version">Check for a new version</string>
     <string name="pw_check_version_how">Opens the website in your browser. This app never goes online by itself.</string>
-    <string name="pw_download">Download</string>
-    <!-- Read out by TalkBack in place of "Download". %1$s is an app, such as PageWright. -->
-    <string name="pw_download_app">Download %1$s</string>
-    <string name="pw_this_app">This app</string>
-    <string name="pw_planned">Planned</string>
-    <string name="pw_family">The Plainwright apps</string>
+    <string name="pw_no_ads">No ads</string>
+    <string name="pw_no_account">No account</string>
+    <string name="pw_no_paywall">Free, all of it</string>
+    <string name="pw_offline">Files stay on your phone</string>
+    <string name="pw_whats_new">What\'s new</string>
+    <string name="pw_report">Report a problem</string>
+    <string name="pw_source_code">Source code</string>
+    <string name="pw_website">plainwright.app</string>
+    <string name="pw_family">More from Plainwright</string>
+    <string name="pw_open">Open</string>
+    <!-- Read out by TalkBack in place of "Open" and "Get". %1$s is an app, such as PageWright. -->
+    <string name="pw_open_app">Open %1$s</string>
+    <string name="pw_download">Get</string>
+    <string name="pw_download_app">Get %1$s</string>
+    <string name="pw_planned">Coming later</string>
+    <string name="pw_licence">Free software under the GNU General Public License, version 3 or later.</string>
 </resources>
